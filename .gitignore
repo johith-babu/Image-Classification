@@ -1,0 +1,19 @@
+# Virtual environments (huge library folders)
+.venv/
+venv/
+
+# Python & Jupyter temporary cache files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# macOS hidden metadata files
+.DS_Store
+
+# Datasets and trained model weights (too large for GitHub)
+data/raw/*
+data/processed/*
+models/*
+
+# Secret keys / environment variables
+.env
