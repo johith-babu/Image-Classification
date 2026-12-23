@@ -17,3 +17,6 @@ models/*
 
 # Secret keys / environment variables
 .env
+
+# Local learning / practice notebooks
+notebooks/
